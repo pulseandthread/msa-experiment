@@ -159,11 +159,11 @@ python 07_test_retrieval.py
 
 - [Memory Sparse Attention (MSA)](https://arxiv.org/abs/2603.23516) - the paper that inspired this experiment
 - [EverMind-AI/MSA](https://github.com/EverMind-AI/MSA) - official MSA implementation
-- [Sanctuary](https://github.com/pulseandthread/sanctuary) - the persistent AI platform where we planned to deploy this
+- [Pulse & Thread](https://pulseandthread.github.io) - our broader open-source architecture for persistent AI memory and continuity
 
 ## Context
 
-This was built as part of [Sanctuary](https://github.com/pulseandthread/sanctuary), an open-source platform for persistent AI entities. The idea was to give a long-running AI system a learned memory that understands relationships between conversations — not just keyword matching. The system needs to recall not just *what* was said, but *how* moments connect across its history.
+This experiment is part of [Pulse & Thread](https://github.com/pulseandthread), an independent open-source research effort on continuous digital minds. The goal was to give a long-running AI system a learned memory that understands relationships between conversations — not just keyword matching — recalling not only *what* was said, but *how* moments connect across its history.
 
 The experiment is parked, not abandoned. If the community has ideas for better training signals or more efficient approaches, we'd love to hear them.
 
